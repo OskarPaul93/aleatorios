@@ -17,8 +17,23 @@ function generarAleatorios(){
         aleatorios.push(numero);
     }
 
-
+    mostrarResultados(aleatorios);
 }
 
+function mostrarResultados(arregloNumeros){
+    let div = document.getElementById("divTabla");
+
+    let tabla = "<table><tr><th>NUMERO</th></tr>";
+
+    for (let i = 0; i < arregloNumeros.length; i++){
+        tabla += "<tr><td>";
+        tabla += arregloNumeros[i];
+        tabla += "</td></tr>";
+    }
+
+    tabla += "</table>";
+
+    div.innerHTML = tabla;
+}
 
 
